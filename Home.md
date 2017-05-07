@@ -1,4 +1,4 @@
-*web-component* is a lightweight library providing interface for building web components.
+*web-component* is a lightweight library providing interface for building [web components](https://www.webcomponents.org/).
 
 Package provides a `decorator` function that allows you to:
 
