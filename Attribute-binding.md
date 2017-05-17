@@ -15,6 +15,8 @@ Docorator will handle for us:
 
 1. What happens is that decorator adds a class property which you can access `this._who` for example to set a default value in a controller
 ```javascript
+import { WebComponent } from 'web-component'
+
 @WebComponent('hello-world', {
   template: require('./hello-world.html')
 })
