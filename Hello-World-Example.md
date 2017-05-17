@@ -33,24 +33,30 @@ export class HelloWorld extends HTMLElement {
 
   // Only called for the who attributes due to observedAttributes
   attributeChangedCallback(name, oldValue, newValue) {
-    this._who = newValue;
+    //don't need to do that decorator takes care of it for us
+    //this._who = newValue;
+
     this._updateRendering();
   }
 
   connectedCallback() {
-    if (this.hasAttribute('who')) {
-      this._who = this.getAttribute('who');
-      this._updateRendering();
-    }
+    //don't need to do that decorator takes care of it for us
+    //if (this.hasAttribute('who')) {
+    //  this._who = this.getAttribute('who');
+    //}
+
+    this._updateRendering();
   }
 
-  get who() {
-    return this._who;
-  }
+  //docorator automatically binds setter and getter methods for attributes
 
-  set who(v) {
-    this.setAttribute("who", v);
-  }
+  //get who() {
+  //  return this._who;
+  //}
+
+  //set who(v) {
+  //  this.setAttribute("who", v);
+  //}
 
   _updateRendering() {
     this.shadowRoot.querySelector('#who').textContent = `, ${this._who}`;
