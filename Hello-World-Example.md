@@ -47,7 +47,7 @@ export class HelloWorld extends HTMLElement {
   }
 
   // Decorator creates setter/getter methods for observed attributes
-  //we do not ahve to do this
+  //we do not have to do this
 
   // get who() {
   //   return this._who;
